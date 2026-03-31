@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adicionar Aluno</title>
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+<body>
+    <h1>Adicionar Aluno</h1>
+    <form action="/adicionar" method="POST">
+        <input type="text" name="nome" class="nome-aluno" placeholder="Nome do aluno">
+        
+        <input type="text" name="sobrenome" class="sobrenome-aluno" placeholder="Sobrenome">
+        
+        <input type="date" name="data_nascimento" class="data-nascimento">
+
+        <button type="submit" class="check">Cadastrar</button>
+    </form>
+</body>
+</html>

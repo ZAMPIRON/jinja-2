@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Chamada</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <main>
+        <h1>Lista de Chamada</h1>
+
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Nome do Aluno</th>
+                <th>Status</th>
+            </tr>
+            {% for chave, valor in context.items() %}
+            <tr>
+                <td>{{ chave }}</td>
+                <td>{{ valor }}</td>
+                <td>
+                    <label class="check">
+                        <input type="checkbox">
+                    </label>
+                </td>
+            </tr>
+            {% endfor %}
+        </table>
+        <h2>Não tem todos os alunos?</h2>
+        <form action="/add" method="post">
+            <input type="text" name="nome" placeholder="Nome do Aluno" required>
+            <button type="submit">Adicionar</button>
+        </form>
+    </main> 
+</body>
+</html>
